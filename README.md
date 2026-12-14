@@ -60,3 +60,8 @@ this project was working by
 Camilo Andres Delgado Galvis 
 Data Analiyst
 
+## author 
+Camilo Andres Delgado Galvis
+Data Analyst / Quality analyst
+
+
